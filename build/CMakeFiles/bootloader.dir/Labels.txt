@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/oak/projects/Ompok-Firmware/build/CMakeFiles/bootloader
+/home/oak/projects/Ompok-Firmware/build/CMakeFiles/bootloader.rule
+/home/oak/projects/Ompok-Firmware/build/CMakeFiles/bootloader-complete.rule
+/home/oak/projects/Ompok-Firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/oak/projects/Ompok-Firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/oak/projects/Ompok-Firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/oak/projects/Ompok-Firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/oak/projects/Ompok-Firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/oak/projects/Ompok-Firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/oak/projects/Ompok-Firmware/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
