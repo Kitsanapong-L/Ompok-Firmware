@@ -754,6 +754,21 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+  include("/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_config/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_board/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_camera/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
   include("/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_core/cmake_install.cmake")
 endif()
 

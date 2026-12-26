@@ -184,8 +184,8 @@ Discarded input sections
                 0x00000000       0x2d esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
  .text.bootloader_sha256_flash_contents
                 0x00000000       0xab esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
- .xt.lit        0x00000000       0x78 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
- .xt.prop       0x00000000      0x7ec esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+ .xt.lit        0x00000000       0x80 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+ .xt.prop       0x00000000      0x834 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
  .text          0x00000000        0x0 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
  .data          0x00000000        0x0 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
  .bss           0x00000000        0x0 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
@@ -3766,7 +3766,7 @@ LOAD /home/oak/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-el
                 0x400041fc                        PROVIDE (_regi2c_impl_write_mask = 0x400041fc)
 
 .iram_loader.text
-                0x40078000     0x3d9f
+                0x40078000     0x3de7
                 0x40078000                        . = ALIGN (0x10)
                 0x40078000                        _loader_text_start = ABSOLUTE (.)
  *(.stub .gnu.warning .gnu.linkonce.literal.* .gnu.linkonce.t.*.literal .gnu.linkonce.t.*)
@@ -3880,9 +3880,12 @@ LOAD /home/oak/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-el
                                  0x14 (size before relaxing)
  .literal.cache_ll_l1_enable_bus$constprop$0
                 0x400781b4        0x4 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+ .literal.write_otadata$isra$0
+                0x400781b8        0x4 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                                 0x18 (size before relaxing)
  .literal.set_actual_ota_seq
-                0x400781b8       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
-                                 0x34 (size before relaxing)
+                0x400781bc        0xc esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                                 0x24 (size before relaxing)
  .literal.cache_ll_l1_get_bus$isra$0
                 0x400781c8       0x1c esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
                                  0x20 (size before relaxing)
@@ -3897,7 +3900,7 @@ LOAD /home/oak/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-el
                                  0x98 (size before relaxing)
  .literal.bootloader_utility_get_selected_boot_partition
                 0x40078260       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
-                                 0x48 (size before relaxing)
+                                 0x58 (size before relaxing)
  .literal.bootloader_reset
                 0x40078270        0x4 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
                                   0xc (size before relaxing)
@@ -4262,334 +4265,337 @@ LOAD /home/oak/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-el
  .text.cache_ll_l1_enable_bus$constprop$0
                 0x4007965c       0x2d esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
  *fill*         0x40079689        0x3 
+ .text.write_otadata$isra$0
+                0x4007968c       0x34 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                                 0x3c (size before relaxing)
  .text.set_actual_ota_seq
-                0x4007968c       0x78 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
-                                 0x88 (size before relaxing)
+                0x400796c0       0x4c esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                                 0x58 (size before relaxing)
  .text.cache_ll_l1_get_bus$isra$0
-                0x40079704       0x73 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
- *fill*         0x40079777        0x1 
+                0x4007970c       0x73 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+ *fill*         0x4007977f        0x1 
  .text.load_image
-                0x40079778      0x16f esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                0x40079780      0x16f esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
                                 0x193 (size before relaxing)
- *fill*         0x400798e7        0x1 
+ *fill*         0x400798ef        0x1 
  .text.bootloader_common_read_otadata
-                0x400798e8       0x79 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                0x400798f0       0x79 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
                                  0x7d (size before relaxing)
-                0x400798e8                bootloader_common_read_otadata
- *fill*         0x40079961        0x3 
+                0x400798f0                bootloader_common_read_otadata
+ *fill*         0x40079969        0x3 
  .text.bootloader_utility_load_partition_table
-                0x40079964      0x181 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                0x4007996c      0x181 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
                                 0x195 (size before relaxing)
-                0x40079964                bootloader_utility_load_partition_table
- *fill*         0x40079ae5        0x3 
+                0x4007996c                bootloader_utility_load_partition_table
+ *fill*         0x40079aed        0x3 
  .text.bootloader_utility_get_selected_boot_partition
-                0x40079ae8       0xe7 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
-                                 0xeb (size before relaxing)
-                0x40079ae8                bootloader_utility_get_selected_boot_partition
- *fill*         0x40079bcf        0x1 
+                0x40079af0      0x127 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                                0x13b (size before relaxing)
+                0x40079af0                bootloader_utility_get_selected_boot_partition
+ *fill*         0x40079c17        0x1 
  .text.bootloader_reset
-                0x40079bd0       0x18 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                0x40079c18       0x18 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
                                  0x1b (size before relaxing)
-                0x40079bd0                bootloader_reset
- *fill*         0x40079be8        0x0 
+                0x40079c18                bootloader_reset
+ *fill*         0x40079c30        0x0 
  .text.bootloader_utility_load_boot_image
-                0x40079be8       0xea esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                0x40079c30       0xea esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
                                 0x106 (size before relaxing)
-                0x40079be8                bootloader_utility_load_boot_image
- *fill*         0x40079cd2        0x0 
- *fill*         0x40079cd2        0x2 
+                0x40079c30                bootloader_utility_load_boot_image
+ *fill*         0x40079d1a        0x0 
+ *fill*         0x40079d1a        0x2 
  .text.index_to_partition
-                0x40079cd4       0x3e esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
- *fill*         0x40079d12        0x0 
- *fill*         0x40079d12        0x0 
- *fill*         0x40079d12        0x0 
- *fill*         0x40079d12        0x0 
- *fill*         0x40079d12        0x0 
- *fill*         0x40079d12        0x0 
- *fill*         0x40079d12        0x0 
- *fill*         0x40079d12        0x0 
- *fill*         0x40079d12        0x0 
- *fill*         0x40079d12        0x2 
+                0x40079d1c       0x3e esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+ *fill*         0x40079d5a        0x0 
+ *fill*         0x40079d5a        0x0 
+ *fill*         0x40079d5a        0x0 
+ *fill*         0x40079d5a        0x0 
+ *fill*         0x40079d5a        0x0 
+ *fill*         0x40079d5a        0x0 
+ *fill*         0x40079d5a        0x0 
+ *fill*         0x40079d5a        0x0 
+ *fill*         0x40079d5a        0x0 
+ *fill*         0x40079d5a        0x2 
  .text.bootloader_debug_buffer
-                0x40079d14        0x5 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
-                0x40079d14                bootloader_debug_buffer
+                0x40079d5c        0x5 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                0x40079d5c                bootloader_debug_buffer
  *libbootloader_support.a:bootloader_sha.*(.literal .text .literal.* .text.*)
- *fill*         0x40079d19        0x3 
+ *fill*         0x40079d61        0x3 
  .text.bootloader_sha256_start
-                0x40079d1c       0x12 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
-                0x40079d1c                bootloader_sha256_start
- *fill*         0x40079d2e        0x2 
+                0x40079d64       0x12 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
+                0x40079d64                bootloader_sha256_start
+ *fill*         0x40079d76        0x2 
  .text.bootloader_sha256_data
-                0x40079d30       0x82 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
-                0x40079d30                bootloader_sha256_data
- *fill*         0x40079db2        0x2 
+                0x40079d78       0x82 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
+                0x40079d78                bootloader_sha256_data
+ *fill*         0x40079dfa        0x2 
  .text.bootloader_sha256_finish
-                0x40079db4       0xba esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
+                0x40079dfc       0xba esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
                                  0xbe (size before relaxing)
-                0x40079db4                bootloader_sha256_finish
- *fill*         0x40079e6e        0x0 
- *fill*         0x40079e6e        0x0 
- *fill*         0x40079e6e        0x0 
+                0x40079dfc                bootloader_sha256_finish
+ *fill*         0x40079eb6        0x0 
+ *fill*         0x40079eb6        0x0 
+ *fill*         0x40079eb6        0x0 
  *libbootloader_support.a:bootloader_console_loader.*(.literal .text .literal.* .text.*)
- *fill*         0x40079e6e        0x2 
+ *fill*         0x40079eb6        0x2 
  .text.bootloader_console_deinit
-                0x40079e70        0xd esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
-                0x40079e70                bootloader_console_deinit
- *fill*         0x40079e7d        0x0 
+                0x40079eb8        0xd esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
+                0x40079eb8                bootloader_console_deinit
+ *fill*         0x40079ec5        0x0 
  *libbootloader_support.a:bootloader_panic.*(.literal .text .literal.* .text.*)
- *fill*         0x40079e7d        0x3 
- .text.__assert_func
-                0x40079e80       0x17 esp-idf/bootloader_support/libbootloader_support.a(bootloader_panic.c.obj)
-                0x40079e80                __assert_func
- *fill*         0x40079e97        0x1 
- .text.unlikely.abort
-                0x40079e98       0x2d esp-idf/bootloader_support/libbootloader_support.a(bootloader_panic.c.obj)
-                0x40079e98                abort
- *fill*         0x40079ec5        0x0 
- *fill*         0x40079ec5        0x0 
- *libbootloader_support.a:bootloader_soc.*(.literal .text .literal.* .text.*)
  *fill*         0x40079ec5        0x3 
+ .text.__assert_func
+                0x40079ec8       0x17 esp-idf/bootloader_support/libbootloader_support.a(bootloader_panic.c.obj)
+                0x40079ec8                __assert_func
+ *fill*         0x40079edf        0x1 
+ .text.unlikely.abort
+                0x40079ee0       0x2d esp-idf/bootloader_support/libbootloader_support.a(bootloader_panic.c.obj)
+                0x40079ee0                abort
+ *fill*         0x40079f0d        0x0 
+ *fill*         0x40079f0d        0x0 
+ *libbootloader_support.a:bootloader_soc.*(.literal .text .literal.* .text.*)
+ *fill*         0x40079f0d        0x3 
  .text.bootloader_ana_clock_glitch_reset_config
-                0x40079ec8        0x5 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
-                0x40079ec8                bootloader_ana_clock_glitch_reset_config
+                0x40079f10        0x5 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
+                0x40079f10                bootloader_ana_clock_glitch_reset_config
  *libbootloader_support.a:esp_image_format.*(.literal .text .literal.* .text.*)
- *fill*         0x40079ecd        0x3 
+ *fill*         0x40079f15        0x3 
  .text.process_checksum
-                0x40079ed0       0xa7 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
- *fill*         0x40079f77        0x1 
+                0x40079f18       0xa7 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+ *fill*         0x40079fbf        0x1 
  .text.bootloader_util_regions_overlap
-                0x40079f78       0x3b esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
- *fill*         0x40079fb3        0x1 
+                0x40079fc0       0x3b esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+ *fill*         0x40079ffb        0x1 
  .text.verify_load_addresses$constprop$0
-                0x40079fb4      0x190 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+                0x40079ffc      0x190 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
                                 0x1a0 (size before relaxing)
  .text.process_appended_hash_and_sig$isra$0
-                0x4007a144       0x5a esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
- *fill*         0x4007a19e        0x2 
+                0x4007a18c       0x5a esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+ *fill*         0x4007a1e6        0x2 
  .text.process_image_header
-                0x4007a1a0       0xc1 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+                0x4007a1e8       0xc1 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
                                  0xd1 (size before relaxing)
- *fill*         0x4007a261        0x3 
+ *fill*         0x4007a2a9        0x3 
  .text.should_load
-                0x4007a264       0x7f esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
- *fill*         0x4007a2e3        0x1 
+                0x4007a2ac       0x7f esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+ *fill*         0x4007a32b        0x1 
  .text.process_segments
-                0x4007a2e4      0x2c4 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+                0x4007a32c      0x2c4 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
                                 0x2d4 (size before relaxing)
  .text.image_load
-                0x4007a5a8      0x1de esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+                0x4007a5f0      0x1de esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
                                 0x1f2 (size before relaxing)
- *fill*         0x4007a786        0x2 
+ *fill*         0x4007a7ce        0x2 
  .text.bootloader_load_image
-                0x4007a788       0x13 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
-                0x4007a788                bootloader_load_image
- *fill*         0x4007a79b        0x0 
- *fill*         0x4007a79b        0x0 
- *fill*         0x4007a79b        0x0 
- *fill*         0x4007a79b        0x0 
- *fill*         0x4007a79b        0x0 
- *fill*         0x4007a79b        0x0 
- *fill*         0x4007a79b        0x0 
+                0x4007a7d0       0x13 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+                0x4007a7d0                bootloader_load_image
+ *fill*         0x4007a7e3        0x0 
+ *fill*         0x4007a7e3        0x0 
+ *fill*         0x4007a7e3        0x0 
+ *fill*         0x4007a7e3        0x0 
+ *fill*         0x4007a7e3        0x0 
+ *fill*         0x4007a7e3        0x0 
+ *fill*         0x4007a7e3        0x0 
  *libbootloader_support.a:flash_encrypt.*(.literal .text .literal.* .text.*)
  *libbootloader_support.a:flash_encryption_secure_features.*(.literal .text .literal.* .text.*)
  *libbootloader_support.a:flash_partitions.*(.literal .text .literal.* .text.*)
- *fill*         0x4007a79b        0x1 
+ *fill*         0x4007a7e3        0x1 
  .text.esp_partition_table_verify
-                0x4007a79c      0x126 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
+                0x4007a7e4      0x126 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
                                 0x129 (size before relaxing)
-                0x4007a79c                esp_partition_table_verify
- *fill*         0x4007a8c2        0x0 
+                0x4007a7e4                esp_partition_table_verify
+ *fill*         0x4007a90a        0x0 
  *libbootloader_support.a:secure_boot.*(.literal .text .literal.* .text.*)
  *libbootloader_support.a:secure_boot_secure_features.*(.literal .text .literal.* .text.*)
  *libbootloader_support.a:secure_boot_signatures_bootloader.*(.literal .text .literal.* .text.*)
  *libmicro-ecc.a:*.*(.literal .text .literal.* .text.*)
  *libspi_flash.a:*.*(.literal .text .literal.* .text.*)
  *libhal.a:mmu_hal.*(.literal .text .literal.* .text.*)
- *fill*         0x4007a8c2        0x2 
+ *fill*         0x4007a90a        0x2 
  .text.mmu_hal_ctx_init
-                0x4007a8c4        0xe esp-idf/hal/libhal.a(mmu_hal.c.obj)
-                0x4007a8c4                mmu_hal_ctx_init
- *fill*         0x4007a8d2        0x2 
+                0x4007a90c        0xe esp-idf/hal/libhal.a(mmu_hal.c.obj)
+                0x4007a90c                mmu_hal_ctx_init
+ *fill*         0x4007a91a        0x2 
  .text.mmu_hal_unmap_all
-                0x4007a8d4       0x3e esp-idf/hal/libhal.a(mmu_hal.c.obj)
-                0x4007a8d4                mmu_hal_unmap_all
- *fill*         0x4007a912        0x0 
- *fill*         0x4007a912        0x0 
+                0x4007a91c       0x3e esp-idf/hal/libhal.a(mmu_hal.c.obj)
+                0x4007a91c                mmu_hal_unmap_all
+ *fill*         0x4007a95a        0x0 
+ *fill*         0x4007a95a        0x0 
  *libhal.a:efuse_hal.*(.literal .text .literal.* .text.*)
- *fill*         0x4007a912        0x2 
+ *fill*         0x4007a95a        0x2 
  .text.efuse_hal_get_rated_freq_mhz
-                0x4007a914       0x21 esp-idf/hal/libhal.a(efuse_hal.c.obj)
-                0x4007a914                efuse_hal_get_rated_freq_mhz
- *fill*         0x4007a935        0x0 
+                0x4007a95c       0x21 esp-idf/hal/libhal.a(efuse_hal.c.obj)
+                0x4007a95c                efuse_hal_get_rated_freq_mhz
+ *fill*         0x4007a97d        0x0 
  *libesp_hal_wdt.a:wdt_hal_iram.*(.literal .text .literal.* .text.*)
- *fill*         0x4007a935        0x3 
+ *fill*         0x4007a97d        0x3 
  .text.wdt_hal_init
-                0x4007a938      0x25b esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
-                0x4007a938                wdt_hal_init
- *fill*         0x4007ab93        0x1 
+                0x4007a980      0x25b esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+                0x4007a980                wdt_hal_init
+ *fill*         0x4007abdb        0x1 
  .text.wdt_hal_config_stage
-                0x4007ab94      0x137 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
-                0x4007ab94                wdt_hal_config_stage
- *fill*         0x4007accb        0x1 
+                0x4007abdc      0x137 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+                0x4007abdc                wdt_hal_config_stage
+ *fill*         0x4007ad13        0x1 
  .text.wdt_hal_write_protect_disable
-                0x4007accc       0x1d esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
-                0x4007accc                wdt_hal_write_protect_disable
- *fill*         0x4007ace9        0x0 
- *fill*         0x4007ace9        0x0 
- *fill*         0x4007ace9        0x0 
- *fill*         0x4007ace9        0x3 
+                0x4007ad14       0x1d esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+                0x4007ad14                wdt_hal_write_protect_disable
+ *fill*         0x4007ad31        0x0 
+ *fill*         0x4007ad31        0x0 
+ *fill*         0x4007ad31        0x0 
+ *fill*         0x4007ad31        0x3 
  .text.wdt_hal_write_protect_enable
-                0x4007acec       0x1c esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
-                0x4007acec                wdt_hal_write_protect_enable
+                0x4007ad34       0x1c esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+                0x4007ad34                wdt_hal_write_protect_enable
  .text.wdt_hal_enable
-                0x4007ad08       0x48 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
-                0x4007ad08                wdt_hal_enable
+                0x4007ad50       0x48 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+                0x4007ad50                wdt_hal_enable
  .text.wdt_hal_set_flashboot_en
-                0x4007ad50       0x43 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
-                0x4007ad50                wdt_hal_set_flashboot_en
+                0x4007ad98       0x43 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+                0x4007ad98                wdt_hal_set_flashboot_en
  *libesp_hw_support.a:rtc_clk.*(.literal .text .literal.* .text.*)
- *fill*         0x4007ad93        0x1 
+ *fill*         0x4007addb        0x1 
  .text.rtc_clk_32k_enable_common
-                0x4007ad94       0x88 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007addc       0x88 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
  .text.rtc_clk_bbpll_disable
-                0x4007ae1c       0x3c esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007ae64       0x3c esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
  .text.rtc_clk_32k_enable
-                0x4007ae58       0x38 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007ae58                rtc_clk_32k_enable
+                0x4007aea0       0x38 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007aea0                rtc_clk_32k_enable
  .text.rtc_clk_8m_enable
-                0x4007ae90       0x7f esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007ae90                rtc_clk_8m_enable
- *fill*         0x4007af0f        0x1 
+                0x4007aed8       0x7f esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007aed8                rtc_clk_8m_enable
+ *fill*         0x4007af57        0x1 
  .text.rtc_clk_8m_enabled
-                0x4007af10       0x18 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007af10                rtc_clk_8m_enabled
+                0x4007af58       0x18 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007af58                rtc_clk_8m_enabled
  .text.rtc_clk_8md256_enabled
-                0x4007af28       0x18 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007af28                rtc_clk_8md256_enabled
+                0x4007af70       0x18 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007af70                rtc_clk_8md256_enabled
  .text.rtc_clk_slow_src_set
-                0x4007af40       0x79 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007af88       0x79 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
                                  0x7c (size before relaxing)
-                0x4007af40                rtc_clk_slow_src_set
- *fill*         0x4007afb9        0x3 
+                0x4007af88                rtc_clk_slow_src_set
+ *fill*         0x4007b001        0x3 
  .text.rtc_clk_slow_src_get
-                0x4007afbc       0x1b esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007afbc                rtc_clk_slow_src_get
- *fill*         0x4007afd7        0x1 
+                0x4007b004       0x1b esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007b004                rtc_clk_slow_src_get
+ *fill*         0x4007b01f        0x1 
  .text.rtc_clk_slow_freq_get_hz
-                0x4007afd8       0x24 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007afd8                rtc_clk_slow_freq_get_hz
+                0x4007b020       0x24 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007b020                rtc_clk_slow_freq_get_hz
  .text.rtc_clk_fast_src_set
-                0x4007affc       0x3b esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007affc                rtc_clk_fast_src_set
- *fill*         0x4007b037        0x1 
+                0x4007b044       0x3b esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007b044                rtc_clk_fast_src_set
+ *fill*         0x4007b07f        0x1 
  .text.rtc_clk_fast_src_get
-                0x4007b038       0x10 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007b038                rtc_clk_fast_src_get
+                0x4007b080       0x10 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007b080                rtc_clk_fast_src_get
  .text.rtc_clk_cpu_freq_mhz_to_config
-                0x4007b048       0x5a esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007b048                rtc_clk_cpu_freq_mhz_to_config
- *fill*         0x4007b0a2        0x2 
+                0x4007b090       0x5a esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007b090                rtc_clk_cpu_freq_mhz_to_config
+ *fill*         0x4007b0ea        0x2 
  .text.rtc_clk_cpu_freq_get_config
-                0x4007b0a4       0x89 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007b0ec       0x89 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
                                  0x8d (size before relaxing)
-                0x4007b0a4                rtc_clk_cpu_freq_get_config
- *fill*         0x4007b12d        0x3 
+                0x4007b0ec                rtc_clk_cpu_freq_get_config
+ *fill*         0x4007b175        0x3 
  .text.rtc_clk_xtal_freq_update
-                0x4007b130       0x26 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007b130                rtc_clk_xtal_freq_update
- *fill*         0x4007b156        0x2 
+                0x4007b178       0x26 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007b178                rtc_clk_xtal_freq_update
+ *fill*         0x4007b19e        0x2 
  .text.rtc_clk_cpu_freq_to_pll_mhz
-                0x4007b158       0x96 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007b1a0       0x96 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
                                  0xa1 (size before relaxing)
- *fill*         0x4007b1ee        0x2 
+ *fill*         0x4007b236        0x2 
  .text.rtc_clk_cpu_freq_set_config
-                0x4007b1f0      0x2b1 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007b238      0x2b1 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
                                 0x2c5 (size before relaxing)
-                0x4007b1f0                rtc_clk_cpu_freq_set_config
- *fill*         0x4007b4a1        0x3 
+                0x4007b238                rtc_clk_cpu_freq_set_config
+ *fill*         0x4007b4e9        0x3 
  .text.rtc_clk_apb_freq_get
-                0x4007b4a4       0x2d esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
-                0x4007b4a4                rtc_clk_apb_freq_get
- *fill*         0x4007b4d1        0x0 
- *fill*         0x4007b4d1        0x0 
- *fill*         0x4007b4d1        0x0 
- *fill*         0x4007b4d1        0x0 
- *fill*         0x4007b4d1        0x0 
- *fill*         0x4007b4d1        0x0 
- *fill*         0x4007b4d1        0x0 
- *fill*         0x4007b4d1        0x0 
- *fill*         0x4007b4d1        0x0 
+                0x4007b4ec       0x2d esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x4007b4ec                rtc_clk_apb_freq_get
+ *fill*         0x4007b519        0x0 
+ *fill*         0x4007b519        0x0 
+ *fill*         0x4007b519        0x0 
+ *fill*         0x4007b519        0x0 
+ *fill*         0x4007b519        0x0 
+ *fill*         0x4007b519        0x0 
+ *fill*         0x4007b519        0x0 
+ *fill*         0x4007b519        0x0 
+ *fill*         0x4007b519        0x0 
  *libesp_hw_support.a:rtc_time.*(.literal .text .literal.* .text.*)
- *fill*         0x4007b4d1        0x3 
+ *fill*         0x4007b519        0x3 
  .text.rtc_clk_cal_internal
-                0x4007b4d4      0x1d2 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
+                0x4007b51c      0x1d2 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
                                 0x1da (size before relaxing)
- *fill*         0x4007b6a6        0x2 
+ *fill*         0x4007b6ee        0x2 
  .text.rtc_clk_cal_ratio
-                0x4007b6a8       0x33 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
+                0x4007b6f0       0x33 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
                                  0x37 (size before relaxing)
-                0x4007b6a8                rtc_clk_cal_ratio
- *fill*         0x4007b6db        0x1 
+                0x4007b6f0                rtc_clk_cal_ratio
+ *fill*         0x4007b723        0x1 
  .text.rtc_clk_wait_for_slow_cycle
-                0x4007b6dc       0xa7 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
-                0x4007b6dc                rtc_clk_wait_for_slow_cycle
- *fill*         0x4007b783        0x1 
+                0x4007b724       0xa7 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
+                0x4007b724                rtc_clk_wait_for_slow_cycle
+ *fill*         0x4007b7cb        0x1 
  .text.startup.enable_timer_group0_for_calibration
-                0x4007b784       0x40 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
- *fill*         0x4007b7c4        0x0 
- *fill*         0x4007b7c4        0x0 
- *fill*         0x4007b7c4        0x0 
- *fill*         0x4007b7c4        0x0 
+                0x4007b7cc       0x40 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
+ *fill*         0x4007b80c        0x0 
+ *fill*         0x4007b80c        0x0 
+ *fill*         0x4007b80c        0x0 
+ *fill*         0x4007b80c        0x0 
  *libefuse.a:*.*(.literal .text .literal.* .text.*)
  *libesp_rom.a:*.*(.literal .text .literal.* .text.*)
  .text.esp_rom_set_cpu_ticks_per_us
-                0x4007b7c4        0xf esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
-                0x4007b7c4                esp_rom_set_cpu_ticks_per_us
- *fill*         0x4007b7d3        0x1 
+                0x4007b80c        0xf esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
+                0x4007b80c                esp_rom_set_cpu_ticks_per_us
+ *fill*         0x4007b81b        0x1 
  .text.esp_rom_spiflash_read_status
-                0x4007b7d4       0x5a esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
-                0x4007b7d4                esp_rom_spiflash_read_status
- *fill*         0x4007b82e        0x2 
+                0x4007b81c       0x5a esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+                0x4007b81c                esp_rom_spiflash_read_status
+ *fill*         0x4007b876        0x2 
  .text.esp_rom_spiflash_wait_idle
-                0x4007b830       0x2d esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
-                0x4007b830                esp_rom_spiflash_wait_idle
- *fill*         0x4007b85d        0x3 
+                0x4007b878       0x2d esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+                0x4007b878                esp_rom_spiflash_wait_idle
+ *fill*         0x4007b8a5        0x3 
  .text.esp_rom_spiflash_enable_write$constprop$0$isra$0
-                0x4007b860       0x39 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+                0x4007b8a8       0x39 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
                                  0x3c (size before relaxing)
- *fill*         0x4007b899        0x3 
+ *fill*         0x4007b8e1        0x3 
  .text.esp_rom_spiflash_program_page_internal$constprop$0
-                0x4007b89c       0xce esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+                0x4007b8e4       0xce esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
                                  0xd2 (size before relaxing)
- *fill*         0x4007b96a        0x2 
+ *fill*         0x4007b9b2        0x2 
  .text.esp_rom_spiflash_erase_sector
-                0x4007b96c       0x81 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+                0x4007b9b4       0x81 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
                                  0x89 (size before relaxing)
-                0x4007b96c                esp_rom_spiflash_erase_sector
- *fill*         0x4007b9ed        0x3 
+                0x4007b9b4                esp_rom_spiflash_erase_sector
+ *fill*         0x4007ba35        0x3 
  .text.esp_rom_spiflash_write
-                0x4007b9f0       0x9a esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
-                0x4007b9f0                esp_rom_spiflash_write
- *fill*         0x4007ba8a        0x2 
+                0x4007ba38       0x9a esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+                0x4007ba38                esp_rom_spiflash_write
+ *fill*         0x4007bad2        0x2 
  .text.esp_rom_spiflash_write_encrypted
-                0x4007ba8c       0x57 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
-                0x4007ba8c                esp_rom_spiflash_write_encrypted
- *fill*         0x4007bae3        0x1 
+                0x4007bad4       0x57 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+                0x4007bad4                esp_rom_spiflash_write_encrypted
+ *fill*         0x4007bb2b        0x1 
  .text.esp_rom_spiflash_read
-                0x4007bae4      0x2bb esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+                0x4007bb2c      0x2bb esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
                                 0x2bf (size before relaxing)
-                0x4007bae4                esp_rom_spiflash_read
- *fill*         0x4007bd9f        0x0 
- *fill*         0x4007bd9f        0x0 
- *fill*         0x4007bd9f        0x0 
- *fill*         0x4007bd9f        0x0 
- *fill*         0x4007bd9f        0x0 
- *fill*         0x4007bd9f        0x0 
- *fill*         0x4007bd9f        0x0 
+                0x4007bb2c                esp_rom_spiflash_read
+ *fill*         0x4007bde7        0x0 
+ *fill*         0x4007bde7        0x0 
+ *fill*         0x4007bde7        0x0 
+ *fill*         0x4007bde7        0x0 
+ *fill*         0x4007bde7        0x0 
+ *fill*         0x4007bde7        0x0 
+ *fill*         0x4007bde7        0x0 
  *(.fini.literal)
  *(.fini)
  *(.gnu.version)
-                0x4007bd9f                        _loader_text_end = ABSOLUTE (.)
+                0x4007bde7                        _loader_text_end = ABSOLUTE (.)
 
 .iram.text      0x40080400        0x0
                 0x40080400                        . = ALIGN (0x10)
@@ -4681,9 +4687,12 @@ LOAD /home/oak/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-el
  .rodata.try_load_partition.str1.1
                 0x3fff16b3        0x0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
                                  0x37 (size before relaxing)
+ .rodata.write_otadata$isra$0.str1.1
+                0x3fff16b3        0x0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                                 0x3a (size before relaxing)
  .rodata.set_actual_ota_seq.str1.1
                 0x3fff16b3        0x0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
-                                 0x6c (size before relaxing)
+                                 0x32 (size before relaxing)
  .rodata.load_image.str1.1
                 0x3fff16b3        0x0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
                                  0x5e (size before relaxing)
@@ -5091,7 +5100,7 @@ LOAD /home/oak/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-el
 .debug_sfnames
  *(.debug_sfnames)
 
-.debug_aranges  0x00000000      0xac8
+.debug_aranges  0x00000000      0xad0
  *(.debug_aranges)
  .debug_aranges
                 0x00000000       0x28 esp-idf/soc/libsoc.a(dport_access.c.obj)
@@ -5102,123 +5111,123 @@ LOAD /home/oak/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-el
  .debug_aranges
                 0x00000070       0x20 esp-idf/main/libmain.a(bootloader_start.c.obj)
  .debug_aranges
-                0x00000090       0xa8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+                0x00000090       0xb0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
  .debug_aranges
-                0x00000138       0x20 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
+                0x00000140       0x20 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
  .debug_aranges
-                0x00000158       0xa0 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+                0x00000160       0xa0 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
  .debug_aranges
-                0x000001f8       0x30 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
+                0x00000200       0x30 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
  .debug_aranges
-                0x00000228       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
+                0x00000230       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
  .debug_aranges
-                0x00000248       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
+                0x00000250       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
  .debug_aranges
-                0x00000268       0x38 esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
+                0x00000270       0x38 esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
  .debug_aranges
-                0x000002a0       0x48 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
+                0x000002a8       0x48 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
  .debug_aranges
-                0x000002e8       0x50 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
+                0x000002f0       0x50 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
  .debug_aranges
-                0x00000338       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
+                0x00000340       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
  .debug_aranges
-                0x00000358       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_mem.c.obj)
+                0x00000360       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_mem.c.obj)
  .debug_aranges
-                0x00000378       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
+                0x00000380       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
  .debug_aranges
-                0x00000398       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_efuse.c.obj)
+                0x000003a0       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_efuse.c.obj)
  .debug_aranges
-                0x000003c0       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random_esp32.c.obj)
+                0x000003c8       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random_esp32.c.obj)
  .debug_aranges
-                0x000003e8       0xb8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
+                0x000003f0       0xb8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
  .debug_aranges
-                0x000004a0       0x60 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
+                0x000004a8       0x60 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
  .debug_aranges
-                0x00000500       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
+                0x00000508       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
  .debug_aranges
-                0x00000520       0x50 esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
+                0x00000528       0x50 esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
  .debug_aranges
-                0x00000570       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
+                0x00000578       0x20 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
  .debug_aranges
-                0x00000590       0x40 esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
+                0x00000598       0x40 esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
  .debug_aranges
-                0x000005d0       0x20 esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
+                0x000005d8       0x20 esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
  .debug_aranges
-                0x000005f0      0x128 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+                0x000005f8      0x128 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
  .debug_aranges
-                0x00000718       0x28 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
+                0x00000720       0x28 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
  .debug_aranges
-                0x00000740       0x30 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
+                0x00000748       0x30 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
  .debug_aranges
-                0x00000770       0x60 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
+                0x00000778       0x60 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
  .debug_aranges
-                0x000007d0       0x38 esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
+                0x000007d8       0x38 esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
  .debug_aranges
-                0x00000808       0x20 esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
+                0x00000810       0x20 esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
  .debug_aranges
-                0x00000828       0xa0 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+                0x00000830       0xa0 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
  .debug_aranges
-                0x000008c8       0x20 esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
+                0x000008d0       0x20 esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
  .debug_aranges
-                0x000008e8       0x20 esp-idf/log/liblog.a(log_timestamp.c.obj)
+                0x000008f0       0x20 esp-idf/log/liblog.a(log_timestamp.c.obj)
  .debug_aranges
-                0x00000908       0x18 esp-idf/soc/libsoc.a(gpio_periph.c.obj)
+                0x00000910       0x18 esp-idf/soc/libsoc.a(gpio_periph.c.obj)
  .debug_aranges
-                0x00000920       0x50 esp-idf/hal/libhal.a(efuse_hal.c.obj)
+                0x00000928       0x50 esp-idf/hal/libhal.a(efuse_hal.c.obj)
  .debug_aranges
-                0x00000970       0x58 esp-idf/hal/libhal.a(efuse_hal.c.obj)
+                0x00000978       0x58 esp-idf/hal/libhal.a(efuse_hal.c.obj)
  .debug_aranges
-                0x000009c8       0x70 esp-idf/hal/libhal.a(mmu_hal.c.obj)
+                0x000009d0       0x70 esp-idf/hal/libhal.a(mmu_hal.c.obj)
  .debug_aranges
-                0x00000a38       0x70 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+                0x00000a40       0x70 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
  .debug_aranges
-                0x00000aa8       0x20 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
+                0x00000ab0       0x20 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
 
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_info     0x00000000    0x2e8a0
+.debug_info     0x00000000    0x2e924
  *(.debug_info .gnu.linkonce.wi.*)
  .debug_info    0x00000000       0xec esp-idf/soc/libsoc.a(dport_access.c.obj)
  .debug_info    0x000000ec      0x18e esp-idf/esp_bootloader_format/libesp_bootloader_format.a(esp_bootloader_desc.c.obj)
  .debug_info    0x0000027a      0x236 esp-idf/bootloader_support/libbootloader_support.a(bootloader_panic.c.obj)
  .debug_info    0x000004b0      0x6cc esp-idf/main/libmain.a(bootloader_start.c.obj)
- .debug_info    0x00000b7c     0x26f9 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
- .debug_info    0x00003275      0x64a esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
- .debug_info    0x000038bf     0x2a21 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
- .debug_info    0x000062e0      0x5ae esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
- .debug_info    0x0000688e       0xbf esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
- .debug_info    0x0000694d       0x52 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
- .debug_info    0x0000699f      0xb02 esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
- .debug_info    0x000074a1     0x1aec esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
- .debug_info    0x00008f8d      0xa68 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
- .debug_info    0x000099f5      0x39b esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
- .debug_info    0x00009d90       0x9f esp-idf/bootloader_support/libbootloader_support.a(bootloader_mem.c.obj)
- .debug_info    0x00009e2f      0x2a8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
- .debug_info    0x0000a0d7     0x217b esp-idf/bootloader_support/libbootloader_support.a(bootloader_efuse.c.obj)
- .debug_info    0x0000c252       0xb6 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random_esp32.c.obj)
- .debug_info    0x0000c308     0x3fd9 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
- .debug_info    0x000102e1     0x1c50 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
- .debug_info    0x00011f31      0x214 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
- .debug_info    0x00012145     0x3c00 esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
- .debug_info    0x00015d45     0x1539 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
- .debug_info    0x0001727e      0x91c esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
- .debug_info    0x00017b9a      0x17b esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
- .debug_info    0x00017d15     0x4f6c esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
- .debug_info    0x0001cc81      0xf38 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
- .debug_info    0x0001dbb9     0x23b5 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
- .debug_info    0x0001ff6e     0x1fd2 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
- .debug_info    0x00021f40      0x1dd esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
- .debug_info    0x0002211d     0x14be esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
- .debug_info    0x000235db      0xdcb esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
- .debug_info    0x000243a6      0x108 esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
- .debug_info    0x000244ae      0x12a esp-idf/log/liblog.a(log_timestamp.c.obj)
- .debug_info    0x000245d8      0x2c3 esp-idf/soc/libsoc.a(gpio_periph.c.obj)
- .debug_info    0x0002489b     0x230d esp-idf/hal/libhal.a(efuse_hal.c.obj)
- .debug_info    0x00026ba8     0x26bc esp-idf/hal/libhal.a(efuse_hal.c.obj)
- .debug_info    0x00029264     0x11f7 esp-idf/hal/libhal.a(mmu_hal.c.obj)
- .debug_info    0x0002a45b     0x4212 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
- .debug_info    0x0002e66d      0x233 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
+ .debug_info    0x00000b7c     0x277d esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+ .debug_info    0x000032f9      0x64a esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
+ .debug_info    0x00003943     0x2a21 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+ .debug_info    0x00006364      0x5ae esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
+ .debug_info    0x00006912       0xbf esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
+ .debug_info    0x000069d1       0x52 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
+ .debug_info    0x00006a23      0xb02 esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
+ .debug_info    0x00007525     0x1aec esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
+ .debug_info    0x00009011      0xa68 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
+ .debug_info    0x00009a79      0x39b esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
+ .debug_info    0x00009e14       0x9f esp-idf/bootloader_support/libbootloader_support.a(bootloader_mem.c.obj)
+ .debug_info    0x00009eb3      0x2a8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
+ .debug_info    0x0000a15b     0x217b esp-idf/bootloader_support/libbootloader_support.a(bootloader_efuse.c.obj)
+ .debug_info    0x0000c2d6       0xb6 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random_esp32.c.obj)
+ .debug_info    0x0000c38c     0x3fd9 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
+ .debug_info    0x00010365     0x1c50 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
+ .debug_info    0x00011fb5      0x214 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
+ .debug_info    0x000121c9     0x3c00 esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
+ .debug_info    0x00015dc9     0x1539 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
+ .debug_info    0x00017302      0x91c esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
+ .debug_info    0x00017c1e      0x17b esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
+ .debug_info    0x00017d99     0x4f6c esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+ .debug_info    0x0001cd05      0xf38 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
+ .debug_info    0x0001dc3d     0x23b5 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
+ .debug_info    0x0001fff2     0x1fd2 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
+ .debug_info    0x00021fc4      0x1dd esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
+ .debug_info    0x000221a1     0x14be esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
+ .debug_info    0x0002365f      0xdcb esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+ .debug_info    0x0002442a      0x108 esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
+ .debug_info    0x00024532      0x12a esp-idf/log/liblog.a(log_timestamp.c.obj)
+ .debug_info    0x0002465c      0x2c3 esp-idf/soc/libsoc.a(gpio_periph.c.obj)
+ .debug_info    0x0002491f     0x230d esp-idf/hal/libhal.a(efuse_hal.c.obj)
+ .debug_info    0x00026c2c     0x26bc esp-idf/hal/libhal.a(efuse_hal.c.obj)
+ .debug_info    0x000292e8     0x11f7 esp-idf/hal/libhal.a(mmu_hal.c.obj)
+ .debug_info    0x0002a4df     0x4212 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+ .debug_info    0x0002e6f1      0x233 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
 
 .debug_abbrev   0x00000000     0x62da
  *(.debug_abbrev)
@@ -5263,90 +5272,90 @@ LOAD /home/oak/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-el
  .debug_abbrev  0x00005d94      0x406 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
  .debug_abbrev  0x0000619a      0x140 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
 
-.debug_line     0x00000000    0x1d7f4
+.debug_line     0x00000000    0x1d9d2
  *(.debug_line)
  .debug_line    0x00000000      0x1b8 esp-idf/soc/libsoc.a(dport_access.c.obj)
  .debug_line    0x000001b8      0x1ee esp-idf/esp_bootloader_format/libesp_bootloader_format.a(esp_bootloader_desc.c.obj)
  .debug_line    0x000003a6      0x3da esp-idf/bootloader_support/libbootloader_support.a(bootloader_panic.c.obj)
  .debug_line    0x00000780      0x59c esp-idf/main/libmain.a(bootloader_start.c.obj)
- .debug_line    0x00000d1c     0x2b93 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
- .debug_line    0x000038af      0x7ce esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
- .debug_line    0x0000407d     0x2acb esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
- .debug_line    0x00006b48      0x73b esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
- .debug_line    0x00007283      0x1ea esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
- .debug_line    0x0000746d       0xa9 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
- .debug_line    0x00007516     0x107b esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
- .debug_line    0x00008591     0x1057 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
- .debug_line    0x000095e8      0x928 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
- .debug_line    0x00009f10      0x578 esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
- .debug_line    0x0000a488       0xee esp-idf/bootloader_support/libbootloader_support.a(bootloader_mem.c.obj)
- .debug_line    0x0000a576      0x544 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
- .debug_line    0x0000aaba      0x2a1 esp-idf/bootloader_support/libbootloader_support.a(bootloader_efuse.c.obj)
- .debug_line    0x0000ad5b      0x8cf esp-idf/bootloader_support/libbootloader_support.a(bootloader_random_esp32.c.obj)
- .debug_line    0x0000b62a     0x2362 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
- .debug_line    0x0000d98c     0x16ee esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
- .debug_line    0x0000f07a      0x241 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
- .debug_line    0x0000f2bb      0xbab esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
- .debug_line    0x0000fe66      0x40d esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
- .debug_line    0x00010273      0xc07 esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
- .debug_line    0x00010e7a      0x205 esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
- .debug_line    0x0001107f     0x2e19 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
- .debug_line    0x00013e98      0xd14 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
- .debug_line    0x00014bac      0xe33 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
- .debug_line    0x000159df     0x12e7 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
- .debug_line    0x00016cc6      0x378 esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
- .debug_line    0x0001703e      0x35e esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
- .debug_line    0x0001739c     0x20da esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
- .debug_line    0x00019476      0x22c esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
- .debug_line    0x000196a2      0x2b4 esp-idf/log/liblog.a(log_timestamp.c.obj)
- .debug_line    0x00019956      0x1f6 esp-idf/soc/libsoc.a(gpio_periph.c.obj)
- .debug_line    0x00019b4c      0x479 esp-idf/hal/libhal.a(efuse_hal.c.obj)
- .debug_line    0x00019fc5      0x9fe esp-idf/hal/libhal.a(efuse_hal.c.obj)
- .debug_line    0x0001a9c3     0x1551 esp-idf/hal/libhal.a(mmu_hal.c.obj)
- .debug_line    0x0001bf14     0x15ee esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
- .debug_line    0x0001d502      0x2f2 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
+ .debug_line    0x00000d1c     0x2d71 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+ .debug_line    0x00003a8d      0x7ce esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
+ .debug_line    0x0000425b     0x2acb esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+ .debug_line    0x00006d26      0x73b esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
+ .debug_line    0x00007461      0x1ea esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
+ .debug_line    0x0000764b       0xa9 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
+ .debug_line    0x000076f4     0x107b esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
+ .debug_line    0x0000876f     0x1057 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
+ .debug_line    0x000097c6      0x928 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
+ .debug_line    0x0000a0ee      0x578 esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
+ .debug_line    0x0000a666       0xee esp-idf/bootloader_support/libbootloader_support.a(bootloader_mem.c.obj)
+ .debug_line    0x0000a754      0x544 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
+ .debug_line    0x0000ac98      0x2a1 esp-idf/bootloader_support/libbootloader_support.a(bootloader_efuse.c.obj)
+ .debug_line    0x0000af39      0x8cf esp-idf/bootloader_support/libbootloader_support.a(bootloader_random_esp32.c.obj)
+ .debug_line    0x0000b808     0x2362 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
+ .debug_line    0x0000db6a     0x16ee esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
+ .debug_line    0x0000f258      0x241 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
+ .debug_line    0x0000f499      0xbab esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
+ .debug_line    0x00010044      0x40d esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
+ .debug_line    0x00010451      0xc07 esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
+ .debug_line    0x00011058      0x205 esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
+ .debug_line    0x0001125d     0x2e19 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+ .debug_line    0x00014076      0xd14 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
+ .debug_line    0x00014d8a      0xe33 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
+ .debug_line    0x00015bbd     0x12e7 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
+ .debug_line    0x00016ea4      0x378 esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
+ .debug_line    0x0001721c      0x35e esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
+ .debug_line    0x0001757a     0x20da esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+ .debug_line    0x00019654      0x22c esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
+ .debug_line    0x00019880      0x2b4 esp-idf/log/liblog.a(log_timestamp.c.obj)
+ .debug_line    0x00019b34      0x1f6 esp-idf/soc/libsoc.a(gpio_periph.c.obj)
+ .debug_line    0x00019d2a      0x479 esp-idf/hal/libhal.a(efuse_hal.c.obj)
+ .debug_line    0x0001a1a3      0x9fe esp-idf/hal/libhal.a(efuse_hal.c.obj)
+ .debug_line    0x0001aba1     0x1551 esp-idf/hal/libhal.a(mmu_hal.c.obj)
+ .debug_line    0x0001c0f2     0x15ee esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+ .debug_line    0x0001d6e0      0x2f2 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
 
-.debug_frame    0x00000000     0x1788
+.debug_frame    0x00000000     0x17a0
  *(.debug_frame)
  .debug_frame   0x00000000       0x40 esp-idf/soc/libsoc.a(dport_access.c.obj)
  .debug_frame   0x00000040       0x28 esp-idf/esp_bootloader_format/libesp_bootloader_format.a(esp_bootloader_desc.c.obj)
  .debug_frame   0x00000068       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_panic.c.obj)
  .debug_frame   0x000000a8       0x28 esp-idf/main/libmain.a(bootloader_start.c.obj)
- .debug_frame   0x000000d0      0x1c0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
- .debug_frame   0x00000290       0x28 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
- .debug_frame   0x000002b8      0x1a8 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
- .debug_frame   0x00000460       0x58 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
- .debug_frame   0x000004b8       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
- .debug_frame   0x000004e0       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
- .debug_frame   0x00000508       0x70 esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
- .debug_frame   0x00000578       0xa0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
- .debug_frame   0x00000618       0xb8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
- .debug_frame   0x000006d0       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
- .debug_frame   0x000006f8       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_mem.c.obj)
- .debug_frame   0x00000720       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
- .debug_frame   0x00000748       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_efuse.c.obj)
- .debug_frame   0x00000788       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random_esp32.c.obj)
- .debug_frame   0x000007c8      0x1f0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
- .debug_frame   0x000009b8       0xe8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
- .debug_frame   0x00000aa0       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
- .debug_frame   0x00000ac8       0xb8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
- .debug_frame   0x00000b80       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
- .debug_frame   0x00000ba8       0x88 esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
- .debug_frame   0x00000c30       0x28 esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
- .debug_frame   0x00000c58      0x340 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
- .debug_frame   0x00000f98       0x40 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
- .debug_frame   0x00000fd8       0x58 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
- .debug_frame   0x00001030       0xe8 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
- .debug_frame   0x00001118       0x70 esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
- .debug_frame   0x00001188       0x28 esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
- .debug_frame   0x000011b0      0x1a8 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
- .debug_frame   0x00001358       0x28 esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
- .debug_frame   0x00001380       0x28 esp-idf/log/liblog.a(log_timestamp.c.obj)
- .debug_frame   0x000013a8       0xb8 esp-idf/hal/libhal.a(efuse_hal.c.obj)
- .debug_frame   0x00001460       0xd0 esp-idf/hal/libhal.a(efuse_hal.c.obj)
- .debug_frame   0x00001530      0x118 esp-idf/hal/libhal.a(mmu_hal.c.obj)
- .debug_frame   0x00001648      0x118 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
- .debug_frame   0x00001760       0x28 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
+ .debug_frame   0x000000d0      0x1d8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+ .debug_frame   0x000002a8       0x28 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
+ .debug_frame   0x000002d0      0x1a8 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+ .debug_frame   0x00000478       0x58 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
+ .debug_frame   0x000004d0       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
+ .debug_frame   0x000004f8       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
+ .debug_frame   0x00000520       0x70 esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
+ .debug_frame   0x00000590       0xa0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
+ .debug_frame   0x00000630       0xb8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
+ .debug_frame   0x000006e8       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
+ .debug_frame   0x00000710       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_mem.c.obj)
+ .debug_frame   0x00000738       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
+ .debug_frame   0x00000760       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_efuse.c.obj)
+ .debug_frame   0x000007a0       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random_esp32.c.obj)
+ .debug_frame   0x000007e0      0x1f0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
+ .debug_frame   0x000009d0       0xe8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
+ .debug_frame   0x00000ab8       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
+ .debug_frame   0x00000ae0       0xb8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
+ .debug_frame   0x00000b98       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
+ .debug_frame   0x00000bc0       0x88 esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
+ .debug_frame   0x00000c48       0x28 esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
+ .debug_frame   0x00000c70      0x340 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+ .debug_frame   0x00000fb0       0x40 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
+ .debug_frame   0x00000ff0       0x58 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
+ .debug_frame   0x00001048       0xe8 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
+ .debug_frame   0x00001130       0x70 esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
+ .debug_frame   0x000011a0       0x28 esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
+ .debug_frame   0x000011c8      0x1a8 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+ .debug_frame   0x00001370       0x28 esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
+ .debug_frame   0x00001398       0x28 esp-idf/log/liblog.a(log_timestamp.c.obj)
+ .debug_frame   0x000013c0       0xb8 esp-idf/hal/libhal.a(efuse_hal.c.obj)
+ .debug_frame   0x00001478       0xd0 esp-idf/hal/libhal.a(efuse_hal.c.obj)
+ .debug_frame   0x00001548      0x118 esp-idf/hal/libhal.a(mmu_hal.c.obj)
+ .debug_frame   0x00001660      0x118 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+ .debug_frame   0x00001778       0x28 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
 
 .debug_str      0x00000000     0xae52
  *(.debug_str)
@@ -5431,39 +5440,39 @@ LOAD /home/oak/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-el
  .debug_str     0x0000ae52        0x0 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
                                 0x37b (size before relaxing)
 
-.debug_loc      0x00000000     0xaec0
+.debug_loc      0x00000000     0xae9e
  *(.debug_loc)
  .debug_loc     0x00000000       0x56 esp-idf/soc/libsoc.a(dport_access.c.obj)
  .debug_loc     0x00000056       0x23 esp-idf/bootloader_support/libbootloader_support.a(bootloader_panic.c.obj)
  .debug_loc     0x00000079       0xec esp-idf/main/libmain.a(bootloader_start.c.obj)
- .debug_loc     0x00000165     0x18f8 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
- .debug_loc     0x00001a5d      0x1bb esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
- .debug_loc     0x00001c18     0x1e76 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
- .debug_loc     0x00003a8e      0x1c4 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
- .debug_loc     0x00003c52      0x343 esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
- .debug_loc     0x00003f95      0x4f1 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
- .debug_loc     0x00004486      0x31a esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
- .debug_loc     0x000047a0       0x57 esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
- .debug_loc     0x000047f7       0x92 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
- .debug_loc     0x00004889     0x155c esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
- .debug_loc     0x00005de5      0x4f0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
- .debug_loc     0x000062d5       0x71 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
- .debug_loc     0x00006346       0x9b esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
- .debug_loc     0x000063e1       0x92 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
- .debug_loc     0x00006473      0x2c8 esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
- .debug_loc     0x0000673b       0x3f esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
- .debug_loc     0x0000677a     0x1061 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
- .debug_loc     0x000077db      0x349 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
- .debug_loc     0x00007b24      0x3b2 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
- .debug_loc     0x00007ed6      0x62d esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
- .debug_loc     0x00008503       0x38 esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
- .debug_loc     0x0000853b      0xbab esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
- .debug_loc     0x000090e6       0xad esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
- .debug_loc     0x00009193       0x38 esp-idf/hal/libhal.a(efuse_hal.c.obj)
- .debug_loc     0x000091cb      0x23c esp-idf/hal/libhal.a(efuse_hal.c.obj)
- .debug_loc     0x00009407     0x118d esp-idf/hal/libhal.a(mmu_hal.c.obj)
- .debug_loc     0x0000a594      0x8ad esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
- .debug_loc     0x0000ae41       0x7f esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
+ .debug_loc     0x00000165     0x18d6 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+ .debug_loc     0x00001a3b      0x1bb esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
+ .debug_loc     0x00001bf6     0x1e76 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+ .debug_loc     0x00003a6c      0x1c4 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
+ .debug_loc     0x00003c30      0x343 esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
+ .debug_loc     0x00003f73      0x4f1 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
+ .debug_loc     0x00004464      0x31a esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
+ .debug_loc     0x0000477e       0x57 esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
+ .debug_loc     0x000047d5       0x92 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
+ .debug_loc     0x00004867     0x155c esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
+ .debug_loc     0x00005dc3      0x4f0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
+ .debug_loc     0x000062b3       0x71 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
+ .debug_loc     0x00006324       0x9b esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
+ .debug_loc     0x000063bf       0x92 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
+ .debug_loc     0x00006451      0x2c8 esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
+ .debug_loc     0x00006719       0x3f esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
+ .debug_loc     0x00006758     0x1061 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+ .debug_loc     0x000077b9      0x349 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
+ .debug_loc     0x00007b02      0x3b2 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
+ .debug_loc     0x00007eb4      0x62d esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
+ .debug_loc     0x000084e1       0x38 esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
+ .debug_loc     0x00008519      0xbab esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+ .debug_loc     0x000090c4       0xad esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
+ .debug_loc     0x00009171       0x38 esp-idf/hal/libhal.a(efuse_hal.c.obj)
+ .debug_loc     0x000091a9      0x23c esp-idf/hal/libhal.a(efuse_hal.c.obj)
+ .debug_loc     0x000093e5     0x118d esp-idf/hal/libhal.a(mmu_hal.c.obj)
+ .debug_loc     0x0000a572      0x8ad esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+ .debug_loc     0x0000ae1f       0x7f esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
 
 .debug_macinfo
  *(.debug_macinfo)
@@ -5471,47 +5480,47 @@ LOAD /home/oak/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-el
 .debug_pubtypes
  *(.debug_pubtypes)
 
-.debug_ranges   0x00000000     0x1b68
+.debug_ranges   0x00000000     0x1b88
  *(.debug_ranges)
  .debug_ranges  0x00000000       0x18 esp-idf/soc/libsoc.a(dport_access.c.obj)
  .debug_ranges  0x00000018       0x10 esp-idf/esp_bootloader_format/libesp_bootloader_format.a(esp_bootloader_desc.c.obj)
  .debug_ranges  0x00000028       0x18 esp-idf/bootloader_support/libbootloader_support.a(bootloader_panic.c.obj)
  .debug_ranges  0x00000040       0x28 esp-idf/main/libmain.a(bootloader_start.c.obj)
- .debug_ranges  0x00000068      0x190 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
- .debug_ranges  0x000001f8       0x70 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
- .debug_ranges  0x00000268      0x3f0 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
- .debug_ranges  0x00000658       0x38 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
- .debug_ranges  0x00000690       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
- .debug_ranges  0x000006a0       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
- .debug_ranges  0x000006b0       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
- .debug_ranges  0x000006f0       0xf0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
- .debug_ranges  0x000007e0       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
- .debug_ranges  0x00000820       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
- .debug_ranges  0x00000848       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_mem.c.obj)
- .debug_ranges  0x00000858       0x48 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
- .debug_ranges  0x000008a0       0x18 esp-idf/bootloader_support/libbootloader_support.a(bootloader_efuse.c.obj)
- .debug_ranges  0x000008b8       0x18 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random_esp32.c.obj)
- .debug_ranges  0x000008d0      0x268 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
- .debug_ranges  0x00000b38      0x158 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
- .debug_ranges  0x00000c90       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
- .debug_ranges  0x00000ca0       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
- .debug_ranges  0x00000ce0       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
- .debug_ranges  0x00000cf0       0x30 esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
- .debug_ranges  0x00000d20       0x10 esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
- .debug_ranges  0x00000d30      0x448 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
- .debug_ranges  0x00001178       0x88 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
- .debug_ranges  0x00001200       0x98 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
- .debug_ranges  0x00001298      0x100 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
- .debug_ranges  0x00001398       0x28 esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
- .debug_ranges  0x000013c0       0x10 esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
- .debug_ranges  0x000013d0      0x110 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
- .debug_ranges  0x000014e0       0x10 esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
- .debug_ranges  0x000014f0       0x10 esp-idf/log/liblog.a(log_timestamp.c.obj)
- .debug_ranges  0x00001500       0x58 esp-idf/hal/libhal.a(efuse_hal.c.obj)
- .debug_ranges  0x00001558      0x160 esp-idf/hal/libhal.a(efuse_hal.c.obj)
- .debug_ranges  0x000016b8      0x2b0 esp-idf/hal/libhal.a(mmu_hal.c.obj)
- .debug_ranges  0x00001968      0x1d8 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
- .debug_ranges  0x00001b40       0x28 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
+ .debug_ranges  0x00000068      0x1b0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_utility.c.obj)
+ .debug_ranges  0x00000218       0x70 esp-idf/bootloader_support/libbootloader_support.a(flash_partitions.c.obj)
+ .debug_ranges  0x00000288      0x3f0 esp-idf/bootloader_support/libbootloader_support.a(esp_image_format.c.obj)
+ .debug_ranges  0x00000678       0x38 esp-idf/bootloader_support/libbootloader_support.a(bootloader_sha.c.obj)
+ .debug_ranges  0x000006b0       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console_loader.c.obj)
+ .debug_ranges  0x000006c0       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_soc.c.obj)
+ .debug_ranges  0x000006d0       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_esp32.c.obj)
+ .debug_ranges  0x00000710       0xf0 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common.c.obj)
+ .debug_ranges  0x00000800       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_common_loader.c.obj)
+ .debug_ranges  0x00000840       0x28 esp-idf/bootloader_support/libbootloader_support.a(bootloader_clock_init.c.obj)
+ .debug_ranges  0x00000868       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_mem.c.obj)
+ .debug_ranges  0x00000878       0x48 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random.c.obj)
+ .debug_ranges  0x000008c0       0x18 esp-idf/bootloader_support/libbootloader_support.a(bootloader_efuse.c.obj)
+ .debug_ranges  0x000008d8       0x18 esp-idf/bootloader_support/libbootloader_support.a(bootloader_random_esp32.c.obj)
+ .debug_ranges  0x000008f0      0x268 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash.c.obj)
+ .debug_ranges  0x00000b58      0x158 esp-idf/bootloader_support/libbootloader_support.a(bootloader_flash_config_esp32.c.obj)
+ .debug_ranges  0x00000cb0       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_reset_common.c.obj)
+ .debug_ranges  0x00000cc0       0x40 esp-idf/bootloader_support/libbootloader_support.a(bootloader_init.c.obj)
+ .debug_ranges  0x00000d00       0x10 esp-idf/bootloader_support/libbootloader_support.a(bootloader_console.c.obj)
+ .debug_ranges  0x00000d10       0x30 esp-idf/efuse/libefuse.a(esp_efuse_fields.c.obj)
+ .debug_ranges  0x00000d40       0x10 esp-idf/esp_hw_support/libesp_hw_support.a(cpu_region_protect.c.obj)
+ .debug_ranges  0x00000d50      0x448 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk.c.obj)
+ .debug_ranges  0x00001198       0x88 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_clk_init.c.obj)
+ .debug_ranges  0x00001220       0x98 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_init.c.obj)
+ .debug_ranges  0x000012b8      0x100 esp-idf/esp_hw_support/libesp_hw_support.a(rtc_time.c.obj)
+ .debug_ranges  0x000013b8       0x28 esp-idf/esp_rom/libesp_rom.a(esp_rom_sys.c.obj)
+ .debug_ranges  0x000013e0       0x10 esp-idf/esp_rom/libesp_rom.a(esp_rom_serial_output.c.obj)
+ .debug_ranges  0x000013f0      0x110 esp-idf/esp_rom/libesp_rom.a(esp_rom_spiflash.c.obj)
+ .debug_ranges  0x00001500       0x10 esp-idf/esp_rom/libesp_rom.a(esp_rom_gpio.c.obj)
+ .debug_ranges  0x00001510       0x10 esp-idf/log/liblog.a(log_timestamp.c.obj)
+ .debug_ranges  0x00001520       0x58 esp-idf/hal/libhal.a(efuse_hal.c.obj)
+ .debug_ranges  0x00001578      0x160 esp-idf/hal/libhal.a(efuse_hal.c.obj)
+ .debug_ranges  0x000016d8      0x2b0 esp-idf/hal/libhal.a(mmu_hal.c.obj)
+ .debug_ranges  0x00001988      0x1d8 esp-idf/esp_hal_wdt/libesp_hal_wdt.a(wdt_hal_iram.c.obj)
+ .debug_ranges  0x00001b60       0x28 esp-idf/esp_hal_security/libesp_hal_security.a(mpu_hal.c.obj)
 
 .debug_weaknames
  *(.debug_weaknames)

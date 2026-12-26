@@ -1,0 +1,6 @@
+Command: /home/oak/.espressif/tools/python/v6.1.1/venv/bin/python -m esptool --chip esp32 merge-bin -o merged-binary.bin -f raw @flash_args
+esptool --chip esp32 merge-bin -o merged-binary.bin -f raw --flash-mode dio --flash-freq 40m --flash-size 4MB 0x1000 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0xd000 ota_data_initial.bin 0x10000 Ompok-Firmware.bin
+esptool v5.7.0
+HINT: Consider using --format hex to avoid flashing unused 0xFF padding between input regions.
+SHA digest in image updated.
+Wrote 0x36230 bytes to file 'merged-binary.bin', ready to flash to offset 0x0.

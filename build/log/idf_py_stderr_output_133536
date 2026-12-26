@@ -1,0 +1,1 @@
+Command: /home/oak/.espressif/tools/python/v6.1.1/venv/bin/python -m esptool --chip esp32 merge-bin -o merged-binary.bin -f raw @flash_args

@@ -1,0 +1,12 @@
+Command: ninja partition-table
+[1/1] cd /home/oak/projects/Ompok-Firmware/build/esp-idf/partition_table && /usr/bin/cmake -E echo "Partition table binary generated. Contents:" && /usr/bin/cmake -E echo "*******************************************************************************" && /home/oak/.espressif/tools/python/v6.1.1/venv/bin/python /home/oak/.espressif/v6.1.1/esp-idf/components/partition_table/gen_esp32part.py -q --offset 0x8000 --primary-bootloader-offset 0x1000 --flash-size 4MB -- /home/oak/projects/Ompok-Firmware/build/partition_table/partition-table.bin && /usr/bin/cmake -E echo "*******************************************************************************"
+Partition table binary generated. Contents:
+*******************************************************************************
+# ESP-IDF Partition Table
+# Name, Type, SubType, Offset, Size, Flags
+nvs,data,nvs,0x9000,16K,
+otadata,data,ota,0xd000,8K,
+phy_init,data,phy,0xf000,4K,
+ota_0,app,ota_0,0x10000,1984K,
+ota_1,app,ota_1,0x200000,1984K,
+*******************************************************************************
