@@ -1167,6 +1167,13 @@
 /home/oak/projects/Ompok-Firmware/build/esp-idf/ulp/CMakeFiles/install.dir
 /home/oak/projects/Ompok-Firmware/build/esp-idf/ulp/CMakeFiles/install/local.dir
 /home/oak/projects/Ompok-Firmware/build/esp-idf/ulp/CMakeFiles/install/strip.dir
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_core/CMakeFiles/__idf_ompok_core.dir
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_core/CMakeFiles/edit_cache.dir
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_core/CMakeFiles/rebuild_cache.dir
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_core/CMakeFiles/list_install_components.dir
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_core/CMakeFiles/install.dir
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_core/CMakeFiles/install/local.dir
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_core/CMakeFiles/install/strip.dir
 /home/oak/projects/Ompok-Firmware/build/esp-idf/espressif__esp-modbus/CMakeFiles/__idf_espressif__esp-modbus.dir
 /home/oak/projects/Ompok-Firmware/build/esp-idf/espressif__esp-modbus/CMakeFiles/edit_cache.dir
 /home/oak/projects/Ompok-Firmware/build/esp-idf/espressif__esp-modbus/CMakeFiles/rebuild_cache.dir
