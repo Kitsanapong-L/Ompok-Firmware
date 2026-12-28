@@ -172,6 +172,8 @@
 		"/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_config/cmake_install.cmake",
 		"/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_board/cmake_install.cmake",
 		"/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_camera/cmake_install.cmake",
+		"/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_motor/cmake_install.cmake",
+		"/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_feeding/cmake_install.cmake",
 		"/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_core/cmake_install.cmake",
 		"/home/oak/projects/Ompok-Firmware/build/esp-idf/espressif__esp-modbus/cmake_install.cmake",
 		"/home/oak/projects/Ompok-Firmware/build/esp-idf/espressif__mqtt/cmake_install.cmake",

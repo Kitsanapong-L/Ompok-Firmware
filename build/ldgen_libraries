@@ -203,9 +203,14 @@
 /home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_board/libompok_board.a
 /home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_camera/libompok_camera.a
 /home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_board/libompok_board.a
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_motor/libompok_motor.a
+/home/oak/projects/Ompok-Firmware/build/esp-idf/esp_driver_rmt/libesp_driver_rmt.a
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_feeding/libompok_feeding.a
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_camera/libompok_camera.a
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_motor/libompok_motor.a
 /home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_core/libompok_core.a
 /home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_config/libompok_config.a
-/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_camera/libompok_camera.a
+/home/oak/projects/Ompok-Firmware/build/esp-idf/ompok_feeding/libompok_feeding.a
 /home/oak/projects/Ompok-Firmware/build/esp-idf/espressif__esp-modbus/libespressif__esp-modbus.a
 /home/oak/projects/Ompok-Firmware/build/esp-idf/espressif__mqtt/libespressif__mqtt.a
 /home/oak/projects/Ompok-Firmware/build/esp-idf/espressif__mqtt/lib/mqtt_utils/libmqtt_utils_lib.a

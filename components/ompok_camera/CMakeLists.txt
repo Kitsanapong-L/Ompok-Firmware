@@ -4,7 +4,7 @@ idf_component_register(
     SRCS "ompok_camera.cpp" "spi.c" "${arducam_source_dir}/ArducamCamera.c"
     INCLUDE_DIRS "." "${arducam_source_dir}"
     REQUIRES esp_common
-    PRIV_REQUIRES esp_driver_gpio esp_driver_spi freertos ompok_board
+    PRIV_REQUIRES esp_driver_gpio esp_driver_spi esp_timer freertos ompok_board
 )
 
 # Keep the upstream SDK diagnostics visible without treating them as errors.
